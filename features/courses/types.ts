@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-export const courseSlugSchema = z.enum(["typescript"]);
+export const courseSlugSchema = z.enum(["typescript", "docker"]);
 
 export type CourseSlug = z.infer<typeof courseSlugSchema>;
 
@@ -21,6 +21,7 @@ export type Lesson = {
 
 export type Slide = {
   number: number;
+  heading: string;
   image?: string;
   description: string;
 };

@@ -8,14 +8,13 @@ const markdownComponents: Components = {
 };
 
 type LessonSlideProps = {
-  title: string;
   slide: Slide;
 };
 
-export function LessonSlide({ title, slide }: LessonSlideProps) {
+export function LessonSlide({ slide }: LessonSlideProps) {
   return (
     <section className="lesson-slide">
-      <h1 className="lesson-slide__title">{title}</h1>
+      <h2 className="lesson-slide__title">{slide.heading}</h2>
 
       <div className="lesson-slide__description" aria-live="polite">
         <Markdown components={markdownComponents}>{slide.description}</Markdown>

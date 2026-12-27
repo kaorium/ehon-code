@@ -1,4 +1,4 @@
 import type { Course } from "../types";
-import { typeScriptCourse } from "./typescript.data";
+import { dockerCourse } from "./docker.data";
 
-export const courses: Array<Course> = [typeScriptCourse];
+export const courses: Array<Course> = [dockerCourse];
