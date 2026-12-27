@@ -1,0 +1,49 @@
+.lesson-slide {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: var(--space-xl);
+}
+
+.lesson-slide__title {
+  flex-basis: 100%;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.lesson-slide__description {
+  flex: 2;
+  min-width: min(100%, 24rem);
+  overflow-wrap: anywhere;
+  font-size: var(--text-lead);
+  line-height: 1.8;
+  white-space: pre-line;
+  letter-spacing: 0.02em;
+}
+
+.lesson-slide__description a {
+  color: var(--color-primary);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: #c9c1f5;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  transition: all 0.2s ease;
+}
+
+.lesson-slide__description a:hover {
+  color: #9793cd;
+}
+
+.lesson-slide__image {
+  max-width: 24rem;
+  margin-right: 230px;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .lesson-slide {
+    flex: 1;
+  }
+}

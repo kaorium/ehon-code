@@ -1,0 +1,89 @@
+.lesson-sidebar {
+  --color-progress-track: var(--color-progress-track-dark);
+
+  flex-shrink: 0;
+  width: 400px;
+  overflow-y: auto;
+  padding: var(--space-xl) 20px;
+  background-color: var(--color-bg-sidebar);
+  border-right: 2px solid #e6e2f5;
+}
+
+.lesson-sidebar__header {
+  padding-inline: var(--space-sm);
+}
+
+.lesson-sidebar__course-title {
+  margin-bottom: var(--space-md);
+  font-size: var(--text-heading);
+  letter-spacing: 0.06em;
+}
+
+.lesson-sidebar__divider {
+  margin: var(--space-xl) 0 var(--space-lg);
+  border: 0;
+  border-top: 2px solid var(--color-border);
+}
+
+.lesson-sidebar__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: var(--space-md);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-body);
+}
+
+.lesson-sidebar__status-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 0;
+  border: 3px solid transparent;
+  background-color: var(--color-bg);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.lesson-sidebar__status-button--completed {
+  border-color: var(--color-progress-fill);
+  background-color: var(--color-progress-fill);
+  color: var(--color-text-white);
+}
+
+.lesson-sidebar__status-button--current {
+  border-color: #206cbd;
+}
+.lesson-sidebar__status-button--incomplete {
+  border-color: var(--color-border-inactive, var(--color-progress-track-dark));
+}
+.lesson-sidebar__link {
+  flex: 1;
+  min-width: 0;
+  padding-block: var(--space-md);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  letter-spacing: 0.02em;
+}
+.lesson-sidebar__item:has([aria-current="step"]) {
+  background-color: var(--color-primary-light);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .lesson-sidebar__link {
+    transition: transform 0.2s ease-out;
+  }
+  .lesson-sidebar__link:hover {
+    transform: translateX(6px);
+  }
+}
+@media (max-width: 767px) {
+  .lesson-sidebar {
+    width: 100%;
+    padding-block: var(--space-lg);
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+}

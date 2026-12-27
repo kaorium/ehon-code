@@ -1,0 +1,32 @@
+.courses-page {
+  background-color: var(--color-bg);
+}
+
+.courses-page__inner {
+  max-width: var(--content-width);
+  margin-inline: auto;
+  padding: 60px var(--content-gutter);
+}
+
+.courses-page__header {
+  margin-bottom: var(--space-2xl);
+}
+
+.courses-page__title {
+  color: var(--color-text);
+  font-size: var(--text-title);
+  font-weight: 700;
+}
+
+.courses-page__description {
+  margin-top: var(--space-sm);
+  color: var(--color-text-muted);
+  font-size: var(--text-body);
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  .courses-page__inner {
+    padding: var(--space-2xl) var(--space-lg);
+  }
+}

@@ -1,0 +1,9 @@
+.lesson-viewer {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: min(100%, var(--content-width));
+  margin-inline: auto;
+  background-color: var(--color-bg);
+  gap: var(--space-xl);
+}

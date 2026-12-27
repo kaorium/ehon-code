@@ -1,0 +1,169 @@
+:root {
+  /* ブランドカラー */
+  --color-primary: #4675c5;
+  --color-primary-dark: #3e68b1;
+  --color-primary-light: #ffffff;
+
+  /* 背景カラー */
+  --color-bg: #ffffff;
+  --color-bg-hero: #fff;
+  --color-bg-sidebar: #f0f6fc;
+  --color-bg-footer: #faf9f9;
+
+  /* テキストカラー */
+  --color-text: #29263e;
+  --color-text-muted: #615e7c;
+  --color-text-white: #ffffff;
+
+  /* プログレスバー */
+  --color-progress-track: #ebe9f4;
+  --color-progress-track-dark: #d5d0e3;
+  --color-progress-fill: #45b38b;
+
+  /* ボーダーカラー */
+  --color-border: #dce6f0;
+
+  /* フォント */
+  --font-sans: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --font-mono: ui-monospace, monospace;
+
+  /* 文字サイズ */
+  --text-caption: 0.75rem;
+  --text-small: 0.875rem;
+  --text-body: 1rem;
+  --text-lead: clamp(1rem, 0.875rem + 0.4vw, 1.125rem);
+  --text-heading: 1.25rem;
+  --text-brand: clamp(1.25rem, 3vw, 1.5rem);
+  --text-title: clamp(1.5rem, 3vw, 2rem);
+  --text-display: clamp(1.75rem, 4vw, 2.6rem);
+
+  /* 余白 */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 62px;
+
+  /* 角丸 */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* コンテンツの最大幅 */
+  --content-width: 1200px;
+  --content-gutter: var(--space-lg);
+  --header-height: 80px;
+
+  color-scheme: light;
+}
+
+@media (max-width: 600px) {
+  :root {
+    --header-height: 56px;
+  }
+}
+
+@media (width > 900px) {
+  :root {
+    --content-gutter: min(7vw, 72px);
+  }
+}
+
+/* 基本的なリセット */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: 1.7;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+h1,
+h2,
+h3,
+ul,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: var(--text-title);
+}
+
+h2,
+h3 {
+  font-size: var(--text-heading);
+}
+
+ul {
+  list-style: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+code,
+pre {
+  font-family: var(--font-mono);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 4px;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+.app-layout__content {
+  flex: 1;
+}
+
+.mobile-break {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .mobile-break {
+    display: inline;
+  }
+}

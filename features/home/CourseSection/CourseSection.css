@@ -1,0 +1,111 @@
+.course-section {
+  padding-bottom: var(--space-2xl);
+  background-color: var(--color-bg);
+}
+
+.course-section__inner {
+  max-width: var(--content-width);
+  margin-inline: auto;
+  padding: 60px var(--content-gutter);
+}
+
+.course-section__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+}
+
+.course-section__intro {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.course-section__title {
+  color: var(--color-text);
+  font-size: var(--text-title);
+  font-weight: 700;
+}
+
+.course-section__description {
+  color: var(--color-text-muted);
+  font-size: var(--text-body);
+}
+
+.course-section__link {
+  color: var(--color-primary-dark);
+  font-size: var(--text-body);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-weight: 600;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .course-section__link {
+    transition: color 0.2s ease;
+  }
+
+  .course-section__link-icon {
+    transition: transform 0.2s ease;
+  }
+
+  .course-section__link:hover {
+    color: var(--color-primary);
+  }
+
+  .course-section__link:hover .course-section__link-icon {
+    transform: translateX(4px);
+  }
+}
+
+.course-section__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-lg);
+}
+
+/* タブレット対応 */
+@media (max-width: 900px) {
+  .course-section__header {
+    flex-direction: column;
+    gap: var(--space-md);
+    text-align: center;
+  }
+
+  .course-section__intro {
+    flex-direction: column;
+    gap: var(--space-sm);
+  }
+
+  .course-section__description {
+    text-wrap: balance;
+  }
+
+  .course-section__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+  .course-section__inner {
+    padding: var(--space-xl) var(--content-gutter) var(--space-2xl);
+  }
+
+  .course-section__header {
+    gap: var(--space-sm);
+    margin-bottom: var(--space-md);
+  }
+
+  .course-section__description,
+  .course-section__link {
+    font-size: var(--text-small);
+  }
+
+  .course-section__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+}
