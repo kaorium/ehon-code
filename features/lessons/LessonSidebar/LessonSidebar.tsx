@@ -1,8 +1,8 @@
+import { Check } from "lucide-react";
 import { routeUrl } from "void/routes";
 import { CourseProgress } from "../../courses/CourseProgress/CourseProgress";
 import type { Course, Lesson } from "../../courses/types";
 import "./LessonSidebar.css";
-import { Check } from "lucide-react";
 
 type LessonSidebarProps = {
   course: Course;
@@ -28,25 +28,35 @@ export function LessonSidebar({
         <CourseProgress value={completed.length} max={course.lessons.length} title={course.title} />
       </div>
 
-      <hr className="lesson-sidebar__divider" />
-
       <nav aria-label="学習ステップ">
-        <ul>
+        <h3 className="lesson-sidebar__heading">学習ステップ</h3>
+        <ul className="lesson-sidebar__list">
           {course.lessons.map((lesson) => {
             const done = completed.includes(lesson.number);
             const current = lesson.number === lessonNumber;
-            const status = done ? "completed" : current ? "current" : "incomplete";
+            const statusClass = done
+              ? " lesson-sidebar__status-button--completed"
+              : current
+                ? " lesson-sidebar__status-button--current"
+                : "";
             return (
-              <li key={lesson.number} className="lesson-sidebar__item">
+              <li
+                key={lesson.number}
+                className={
+                  current
+                    ? "lesson-sidebar__item lesson-sidebar__item--current"
+                    : "lesson-sidebar__item"
+                }
+              >
                 <button
                   type="button"
-                  className={`lesson-sidebar__status-button lesson-sidebar__status-button--${status}`}
+                  className={`lesson-sidebar__status-button${statusClass}`}
                   disabled={disabled}
                   aria-pressed={done}
                   aria-label={`${lesson.title}（${done ? "学習済み、未学習に戻す" : "未学習、学習済みにする"}）`}
                   onClick={() => onToggle(lesson.number)}
                 >
-                  {done && <Check size={21} strokeWidth={2.5} aria-hidden="true" />}
+                  {done ? <Check size={21} strokeWidth={2.5} aria-hidden="true" /> : lesson.number}
                 </button>
                 <a
                   className="lesson-sidebar__link"
@@ -69,7 +79,7 @@ export function LessonSidebar({
                     }
                   }}
                 >
-                  {lesson.number}. {lesson.title}
+                  {lesson.title}
                 </a>
               </li>
             );

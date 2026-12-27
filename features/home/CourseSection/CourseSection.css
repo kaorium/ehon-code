@@ -26,11 +26,16 @@
   color: var(--color-text);
   font-size: var(--text-title);
   font-weight: 700;
+  letter-spacing: 0.03em;
 }
 
 .course-section__description {
   color: var(--color-text-muted);
   font-size: var(--text-body);
+}
+
+.course-section__mobile-break {
+  display: none;
 }
 
 .course-section__link {
@@ -60,12 +65,6 @@
   }
 }
 
-.course-section__grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-lg);
-}
-
 /* タブレット対応 */
 @media (max-width: 900px) {
   .course-section__header {
@@ -82,9 +81,11 @@
   .course-section__description {
     text-wrap: balance;
   }
+}
 
-  .course-section__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+@media (max-width: 767px) {
+  .course-section__mobile-break {
+    display: inline;
   }
 }
 
@@ -102,10 +103,5 @@
   .course-section__description,
   .course-section__link {
     font-size: var(--text-small);
-  }
-
-  .course-section__grid {
-    grid-template-columns: 1fr;
-    gap: var(--space-md);
   }
 }

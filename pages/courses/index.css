@@ -1,8 +1,4 @@
 .courses-page {
-  background-color: var(--color-bg);
-}
-
-.courses-page__inner {
   max-width: var(--content-width);
   margin-inline: auto;
   padding: 60px var(--content-gutter);
@@ -26,7 +22,7 @@
 }
 
 @media (max-width: 600px) {
-  .courses-page__inner {
+  .courses-page {
     padding: var(--space-2xl) var(--space-lg);
   }
 }

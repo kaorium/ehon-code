@@ -1,14 +1,9 @@
 import { Link } from "@void/react";
 import { ChevronRight } from "lucide-react";
-import { CourseCard } from "../../courses/CourseCard/CourseCard";
-import { courses } from "../../courses/data/courses.data";
-import { useLearningProgress } from "../../progress/useLearningProgress";
+import { CourseList } from "../../courses/CourseList/CourseList";
 import "./CourseSection.css";
 
 export function CourseSection() {
-  const progress = useLearningProgress();
-  const featuredCourses = courses.slice(0, 3);
-
   return (
     <section className="course-section" aria-labelledby="course-section-title">
       <div className="course-section__inner">
@@ -19,7 +14,7 @@ export function CourseSection() {
             </h2>
             <p className="course-section__description">
               はじめてでも安心。
-              <br className="mobile-break" />
+              <br className="course-section__mobile-break" />
               コースごとに技術を学べます。
             </p>
           </div>
@@ -30,11 +25,7 @@ export function CourseSection() {
           </Link>
         </div>
 
-        <div className="course-section__grid">
-          {featuredCourses.map((course) => (
-            <CourseCard key={course.slug} course={course} progress={progress} />
-          ))}
-        </div>
+        <CourseList limit={3} />
       </div>
     </section>
   );

@@ -7,7 +7,7 @@
   /* 背景カラー */
   --color-bg: #ffffff;
   --color-bg-hero: #fff;
-  --color-bg-sidebar: #f0f6fc;
+  --color-bg-sidebar: #eef2fc;
   --color-bg-footer: #faf9f9;
 
   /* テキストカラー */
@@ -17,7 +17,7 @@
 
   /* プログレスバー */
   --color-progress-track: #ebe9f4;
-  --color-progress-track-dark: #d5d0e3;
+  --color-progress-track-dark: #d0d4e3;
   --color-progress-fill: #45b38b;
 
   /* ボーダーカラー */
@@ -34,7 +34,7 @@
   --text-lead: clamp(1rem, 0.875rem + 0.4vw, 1.125rem);
   --text-heading: 1.25rem;
   --text-brand: clamp(1.25rem, 3vw, 1.5rem);
-  --text-title: clamp(1.5rem, 3vw, 2rem);
+  --text-title: clamp(1.5rem, 3vw, 1.8rem);
   --text-display: clamp(1.75rem, 4vw, 2.6rem);
 
   /* 余白 */
@@ -49,7 +49,6 @@
   /* 角丸 */
   --radius-sm: 8px;
   --radius-md: 16px;
-  --radius-lg: 24px;
 
   /* コンテンツの最大幅 */
   --content-width: 1200px;
@@ -156,14 +155,4 @@ pre {
 
 .app-layout__content {
   flex: 1;
-}
-
-.mobile-break {
-  display: none;
-}
-
-@media (max-width: 767px) {
-  .mobile-break {
-    display: inline;
-  }
 }

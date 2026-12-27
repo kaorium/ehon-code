@@ -7,17 +7,15 @@ export function Footer() {
       <div className="site-footer__inner">
         <div className="site-footer__grid">
           <div className="site-footer__brand">
-            <div className="site-footer__brand-content">
-              <Link href="/" className="site-footer__logo">
-                えほんコード
-              </Link>
+            <Link href="/" className="site-footer__logo">
+              えほんコード
+            </Link>
 
-              <p className="site-footer__description">
-                絵本のように、楽しく
-                <br />
-                プログラミングを学ぼう。
-              </p>
-            </div>
+            <p className="site-footer__description">
+              絵本のように、楽しく
+              <br />
+              プログラミングを学ぼう。
+            </p>
           </div>
 
           <div className="site-footer__group">
@@ -42,9 +40,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="site-footer__bottom">
-          <small className="site-footer__copyright">© 2026 えほんコード</small>
-        </div>
+        <small className="site-footer__copyright">© 2026 えほんコード</small>
       </div>
     </footer>
   );

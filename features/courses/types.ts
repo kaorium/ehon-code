@@ -22,6 +22,5 @@ export type Lesson = {
 export type Slide = {
   number: number;
   image?: string;
-  imageType?: "illustration" | "screenshot";
   description: string;
 };
