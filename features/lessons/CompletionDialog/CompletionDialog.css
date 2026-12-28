@@ -8,12 +8,15 @@
   color: var(--color-text);
   text-align: center;
 }
+
 .completion-dialog::backdrop {
   background: color-mix(in srgb, var(--color-text) 45%, transparent);
 }
+
 .completion-dialog__message {
   margin-block: var(--space-md) var(--space-lg);
 }
+
 .completion-dialog__button {
   background: var(--color-primary);
   color: var(--color-text-white);

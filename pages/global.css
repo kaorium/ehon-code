@@ -49,6 +49,13 @@
   /* 角丸 */
   --radius-sm: 8px;
   --radius-md: 16px;
+  --radius-button: 2em;
+
+  /* 影 */
+  --shadow-card: 0 2px 8px rgb(45 69 127 / 9%);
+  --shadow-button:
+    0 3px 6px color-mix(in srgb, var(--color-primary-dark) 20%, transparent),
+    inset 0 -3px var(--color-primary-dark);
 
   /* コンテンツの最大幅 */
   --content-width: 1200px;

@@ -2,6 +2,7 @@ import type { Course } from "../types";
 import thumbnail from "../../../assets/images/courses/docker/thumbnail.svg";
 
 import lesson01Slide01 from "../../../assets/images/courses/docker/lessons/01/slide-01.svg";
+import lesson01Slide02 from "../../../assets/images/courses/docker/lessons/01/slide-02.svg";
 
 export const dockerCourse: Course = {
   slug: "docker",
@@ -30,6 +31,7 @@ Dockerを使うと、
         {
           number: 2,
           heading: "Dockerがない世界",
+          image: lesson01Slide02,
           description: `例えば、あなたがラーメン屋を開くことになったとします。
 
 ラーメン屋を開くには、以下の準備が必要になります。

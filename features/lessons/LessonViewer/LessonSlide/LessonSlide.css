@@ -49,6 +49,25 @@
   margin-block-start: 30px;
 }
 
+@media (max-width: 767px) {
+  .lesson-slide {
+    row-gap: var(--space-md);
+  }
+
+  .lesson-slide__title {
+    font-size: clamp(1.4rem, 6vw, 1.5rem);
+    line-height: 1.4;
+  }
+
+  .lesson-slide__description {
+    white-space: normal;
+  }
+
+  .lesson-slide__description > * + * {
+    margin-block-start: 1.2em;
+  }
+}
+
 @container (width >= 50rem) {
   .lesson-slide:has(> .lesson-slide__image) {
     grid-template-columns: minmax(0, 1fr) clamp(24rem, 46%, 45rem);

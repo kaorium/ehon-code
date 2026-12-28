@@ -34,11 +34,9 @@
   margin-block: var(--space-md);
   padding: var(--space-sm) var(--space-lg);
   border: 1px solid var(--color-primary-dark);
-  border-radius: 2em;
+  border-radius: var(--radius-button);
   background-color: var(--color-primary);
-  box-shadow:
-    0 3px 6px color-mix(in srgb, var(--color-primary-dark) 20%, transparent),
-    inset 0 -3px var(--color-primary-dark);
+  box-shadow: var(--shadow-button);
   color: var(--color-text-white);
   font-size: var(--text-lead);
   font-weight: 600;

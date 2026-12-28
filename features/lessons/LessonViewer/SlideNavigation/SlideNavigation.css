@@ -25,7 +25,7 @@
   align-items: center;
   padding: 12px 0;
   gap: var(--space-sm);
-  border-radius: 2em;
+  border-radius: var(--radius-button);
   font-weight: 600;
   letter-spacing: 0.09em;
   transition:
