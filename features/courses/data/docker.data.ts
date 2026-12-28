@@ -1,27 +1,34 @@
 import type { Course } from "../types";
 import thumbnail from "../../../assets/images/courses/docker/thumbnail.svg";
 
+import lesson01Slide01 from "../../../assets/images/courses/docker/lessons/01/slide-01.svg";
+
 export const dockerCourse: Course = {
   slug: "docker",
   title: "Docker入門",
   image: thumbnail,
   thumbnailColor: "#efe4d8",
-  description: `Dockerの世界をのぞいて、コンテナの仕組みを楽しく学びましょう`,
+  description: `Dockerの基本やコンテナの仕組みを\n楽しく理解しましょう`,
 
   lessons: [
     {
       number: 1,
       title: "Dockerとは？",
-
       slides: [
         {
           number: 1,
-          heading: "Dockerとは？",
-          description: `Dockerとは、アプリを動かすために必要なものを
-ひとまとめにして動かせる仕組みのことです。`,
+          heading: "Dockerをはじめよう",
+          image: lesson01Slide01,
+          description: `Dockerとは、アプリケーションを動かすために必要なものを
+ひとまとめにして動かせるツールです。
+
+Dockerを使うと、
+どんなことが便利になるのでしょうか？
+
+まずは、身近な例を使ってDockerの世界をのぞいてみましょう。`,
         },
         {
-          number: 1,
+          number: 2,
           heading: "Dockerがない世界",
           description: `例えば、あなたがラーメン屋を開くと想像してみましょう。
 

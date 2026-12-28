@@ -1,5 +1,6 @@
 .slide-navigation {
   display: grid;
+  margin-block-start: auto;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   column-gap: var(--space-sm);
   align-items: center;
@@ -58,10 +59,4 @@
 .slide-navigation__button--next:enabled:hover {
   background-color: var(--color-primary-dark);
   border-color: var(--color-primary-dark);
-}
-
-@media (max-width: 767px) {
-  .slide-navigation {
-    margin-block-start: auto;
-  }
 }
