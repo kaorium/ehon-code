@@ -60,3 +60,9 @@
   background-color: var(--color-primary-dark);
   border-color: var(--color-primary-dark);
 }
+
+@media (max-width: 767px) {
+  .slide-navigation {
+    padding-block: var(--space-md);
+  }
+}

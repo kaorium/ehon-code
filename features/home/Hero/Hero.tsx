@@ -10,7 +10,7 @@ export function Hero() {
         <p className="hero__tagline">絵本でやさしく学ぶ</p>
 
         <h1 id="hero-title" className="hero__title">
-          コードの世界へ、
+          コードの世界へ
           <br />
           絵本をひらこう
         </h1>

@@ -116,3 +116,17 @@
     letter-spacing: 0.04em;
   }
 }
+
+@media (max-width: 600px) {
+  .hero__inner {
+    padding-block: var(--space-2xl) var(--space-md);
+  }
+
+  .hero__tagline {
+    margin-bottom: 0;
+  }
+
+  .hero__cta {
+    margin-block: var(--space-sm) 0;
+  }
+}

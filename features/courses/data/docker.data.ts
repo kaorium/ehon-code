@@ -7,8 +7,8 @@ export const dockerCourse: Course = {
   slug: "docker",
   title: "Docker入門",
   image: thumbnail,
-  thumbnailColor: "#efe4d8",
-  description: `Dockerの基本やコンテナの仕組みを\n楽しく理解しましょう`,
+  thumbnailColor: "#cde2f9",
+  description: `Dockerの基本やコンテナの仕組みを\n楽しく学べる入門コースです`,
 
   lessons: [
     {
@@ -17,7 +17,7 @@ export const dockerCourse: Course = {
       slides: [
         {
           number: 1,
-          heading: "Dockerをはじめよう",
+          heading: "Dockerとは？",
           image: lesson01Slide01,
           description: `Dockerとは、アプリケーションを動かすために必要なものを
 ひとまとめにして動かせるツールです。
@@ -30,16 +30,17 @@ Dockerを使うと、
         {
           number: 2,
           heading: "Dockerがない世界",
-          description: `例えば、あなたがラーメン屋を開くと想像してみましょう。
+          description: `例えば、あなたがラーメン屋を開くことになったとします。
 
-ラーメン屋を開くたびに、
-以下のような準備が必要になります。
+ラーメン屋を開くには、以下の準備が必要になります。
+- 食材を用意する
+- 調理器具を揃える
 - ガスコンロを設置する
 - 冷蔵庫を用意する
-- 調理器具を揃える
-- 食材を用意する
 - 水道や電気を整備する
-`,
+
+別の場所でラーメン屋を開くときも、また同じ準備が必要です。
+しかも、設備が違うとうまく調理できないかもしれません。`,
         },
       ],
     },

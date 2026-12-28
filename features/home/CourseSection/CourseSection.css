@@ -95,9 +95,8 @@
     padding: var(--space-xl) var(--content-gutter) var(--space-2xl);
   }
 
-  .course-section__header {
-    gap: var(--space-sm);
-    margin-bottom: var(--space-md);
+  .course-section {
+    padding-bottom: 0;
   }
 
   .course-section__description,

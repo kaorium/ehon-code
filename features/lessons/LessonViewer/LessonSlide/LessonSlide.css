@@ -15,7 +15,7 @@
 
 .lesson-slide__description {
   overflow-wrap: anywhere;
-  font-size: clamp(var(--text-lead), 1vw, 1.375rem);
+  font-size: clamp(var(--text-lead), 1vw, 1.4rem);
   line-height: 1.8;
   white-space: pre-line;
   letter-spacing: 0.02em;

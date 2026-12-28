@@ -99,7 +99,7 @@
 @media (max-width: 767px) {
   .lesson-sidebar {
     width: 100%;
-    padding: var(--space-md);
+    padding: var(--space-lg);
     border-right: none;
     border-bottom: 1px solid var(--color-border);
   }
@@ -109,11 +109,15 @@
   }
 
   .lesson-sidebar__header {
-    padding-bottom: var(--space-xs);
+    padding: 0 0 var(--space-md);
     border-bottom: none;
   }
 
-  .lesson-sidebar__link {
-    padding-block: 12px;
+  .lesson-sidebar__list {
+    gap: var(--space-sm);
+  }
+
+  .lesson-sidebar__item {
+    padding-inline: var(--space-md);
   }
 }
