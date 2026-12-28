@@ -27,23 +27,22 @@ export function useLessonNavigation(course: Course, lesson: Lesson) {
     (item) => item !== lesson && !completed.includes(item.number),
   );
   const last = slide === lesson.slides.length;
-  const isCompleted = completed.includes(lesson.number);
-  const finishes = !remaining && !isCompleted;
-  const nextLesson = next ?? remaining;
+  const finishes = !remaining && !completed.includes(lesson.number);
+  const target = next ?? remaining;
 
-  function getNextLabel() {
-    if (dialog) {
-      return "学習完了";
-    }
-    if (!last) {
-      return "次へ";
-    }
+  let label = "次へ";
+
+  if (dialog) {
+    label = "学習完了";
+  } else if (last) {
     if (finishes) {
-      return "学習完了";
+      label = "学習完了";
+    } else if (target) {
+      label = `レッスン${target.number}へ`;
+    } else {
+      label = "復習を終える";
     }
-    return nextLesson ? `レッスン${nextLesson.number}へ` : "復習を終える";
   }
-
   useLayoutEffect(() => {
     setPending(false);
     setDialog(false);
@@ -141,13 +140,13 @@ export function useLessonNavigation(course: Course, lesson: Lesson) {
     if (!last) {
       return moveSlide(slide + 1);
     }
-    if (!isCompleted && !mark(lesson.number, true)) {
+    if (!completed.includes(lesson.number) && !mark(lesson.number, true)) {
       return;
     }
     if (finishes) {
       setDialog(true);
     } else {
-      void visit(nextLesson);
+      void visit(next ?? remaining);
     }
   }
 
@@ -159,7 +158,7 @@ export function useLessonNavigation(course: Course, lesson: Lesson) {
     dialog,
     pending,
     slide,
-    label: getNextLabel(),
+    label,
     close: () => setDialog(false),
     exit: () => void visit(),
     open: (item: Lesson) => void visit(item),

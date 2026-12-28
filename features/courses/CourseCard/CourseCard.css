@@ -67,6 +67,10 @@
 
 /* スマートフォン対応 */
 @media (max-width: 600px) {
+  .course-card {
+    margin-inline: var(--space-md);
+  }
+
   .course-card__image {
     aspect-ratio: 3.2 / 1;
   }
