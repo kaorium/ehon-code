@@ -10,6 +10,7 @@ export function CompletionDialog({ pending, onClose, onExit }: Props) {
     if (!dialog) {
       return;
     }
+    dialog.autofocus = true;
     dialog.showModal();
     return () => dialog.close();
   }, []);

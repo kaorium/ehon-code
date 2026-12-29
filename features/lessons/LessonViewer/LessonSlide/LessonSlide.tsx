@@ -1,9 +1,25 @@
+import { Children, Fragment } from "react";
+import type { ReactNode } from "react";
 import Markdown from "react-markdown";
 import type { Components } from "react-markdown";
 import type { Slide } from "../../../courses/types";
 import "./LessonSlide.css";
 
+function renderSoftBreaks(child: ReactNode) {
+  if (typeof child !== "string" || !child.includes("\n")) {
+    return child;
+  }
+
+  return child.split("\n").map((line, index) => (
+    <Fragment key={index}>
+      {index > 0 && <br className="lesson-slide__soft-break" />}
+      {line}
+    </Fragment>
+  ));
+}
+
 const markdownComponents: Components = {
+  p: ({ children }) => <p>{Children.map(children, renderSoftBreaks)}</p>,
   a: ({ node: _node, ...props }) => <a {...props} className="lesson-slide__link" />,
 };
 

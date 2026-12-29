@@ -68,6 +68,10 @@
     white-space: normal;
   }
 
+  .lesson-slide__soft-break {
+    display: none;
+  }
+
   .lesson-slide__description > * + * {
     margin-block-start: 1.2em;
   }
