@@ -14,10 +14,12 @@ type LessonSlideProps = {
 export function LessonSlide({ slide }: LessonSlideProps) {
   return (
     <section className="lesson-slide">
-      <h2 className="lesson-slide__title">{slide.heading}</h2>
+      <div className="lesson-slide__text">
+        <h2 className="lesson-slide__title">{slide.heading}</h2>
 
-      <div className="lesson-slide__description" aria-live="polite">
-        <Markdown components={markdownComponents}>{slide.description}</Markdown>
+        <div className="lesson-slide__description" aria-live="polite">
+          <Markdown components={markdownComponents}>{slide.description}</Markdown>
+        </div>
       </div>
 
       {slide.image && <img className="lesson-slide__image" src={slide.image} alt="" />}

@@ -5,8 +5,13 @@
   gap: var(--space-xl);
 }
 
+.lesson-slide__text {
+  display: grid;
+  gap: inherit;
+}
+
 .lesson-slide__title {
-  grid-column: 1 / -1;
+  overflow-wrap: anywhere;
   font-size: clamp(2rem, 1.75vw, 2.5rem);
   font-weight: 700;
   margin-bottom: 20px;
@@ -42,8 +47,8 @@
 }
 
 .lesson-slide__image {
-  width: clamp(24rem, 80%, 34rem);
-  max-width: 100%;
+  width: clamp(21.6rem, 72%, 30.6rem);
+  max-width: 90%;
   height: auto;
   justify-self: center;
   margin-block-start: 30px;
@@ -70,11 +75,13 @@
 
 @container (width >= 50rem) {
   .lesson-slide:has(> .lesson-slide__image) {
-    grid-template-columns: minmax(0, 1fr) clamp(24rem, 46%, 45rem);
+    grid-template-columns: repeat(2, minmax(0, 45rem));
+    justify-content: center;
+    column-gap: 0;
   }
 
   .lesson-slide__image {
-    width: 100%;
-    margin-block-start: 0;
+    width: 90%;
+    justify-self: start;
   }
 }
