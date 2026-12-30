@@ -1,4 +1,4 @@
-import { getCourseProgress } from "../../progress/storage";
+import { getCourseProgress, savePosition } from "../../progress/storage";
 import type { LearningProgress } from "../../progress/types";
 import { Link } from "@void/react";
 import { ChevronRight } from "lucide-react";
@@ -15,6 +15,15 @@ type CourseCardProps = {
 export function CourseCard({ course, progress }: CourseCardProps) {
   const { lastVisited, completedLessons, started, complete } = getCourseProgress(course, progress);
   const label = complete ? "復習する" : started ? "学習を再開する" : "学習を始める";
+
+  function startReview() {
+    try {
+      savePosition(course, { lessonNumber: lastVisited.lessonNumber, slideNumber: 1 });
+    } catch {
+      // 保存できない場合もレッスンへの遷移は続ける。
+    }
+  }
+
   return (
     <article className="course-card">
       <div
@@ -36,6 +45,7 @@ export function CourseCard({ course, progress }: CourseCardProps) {
           title={course.title}
         />
         <Link
+          onClick={complete ? startReview : undefined}
           href={routeUrl("/courses/[courseSlug]/[lessonNumber]", {
             params: { courseSlug: course.slug, lessonNumber: lastVisited.lessonNumber },
           })}
